@@ -9,10 +9,10 @@ API is built on the HTTP protocol, using GET / POST way to obtain the response c
 
 If you have any questions, contact us via publisher@mobvista.com . 
 
-[1. Basic Request URL](https://github.com/mobvistateam/Agent-API/wiki/Basic-Request-URL)    
-[2. General Parameters](https://github.com/mobvistateam/Agent-API/wiki/General-Parameters)       
-[3. How to get APIKEY and APPID?](https://github.com/mobvistateam/Agent-API/wiki/How-to-get-API-KEY-and-APP-ID%3F)   
-[4. Response](https://github.com/mobvistateam/Agent-API/wiki/Response)    
-[5. Status](https://github.com/mobvistateam/Agent-API/wiki/Status)    
+[1. Basic Request URL](https://github.com/mobvistateam/Open-API/wiki/Basic-Request-URL)    
+[2. General Parameters](https://github.com/mobvistateam/Open-API/wiki/General-Parameters)       
+[3. How to get APIKEY and APPID?](https://github.com/mobvistateam/Open-API/wiki/How-to-get-API-KEY-AND-APP-ID%3F)   
+[4. Response](https://github.com/mobvistateam/Open-API/wiki/Response)    
+[5. Status](https://github.com/mobvistateam/Open-API/wiki/Status)    
 
 ***
