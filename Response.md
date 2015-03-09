@@ -15,11 +15,11 @@ A node of the <b>data</b>
 <tr><td><em><b>Field</b></em></td><td><em><b>Description</b></em></td>
 <tr><td>title</td><td>title of the app</td>
 <tr><td>desc</td><td>desccription of the app</td>
-<tr><td>packageName</td><td>package name of the app</td>
-<tr><td>iconUrl</td><td>icon of the app</td>
-<tr><td>imageUrl</td><td>image of the app</td>
-<tr><td>clickUrl</td><td>URL that have to be requested when the ad is clicked</td>
-<tr><td>impressionUrl</td><td>URL that have to be requested when the ad is displayed</td>
+<tr><td>package_name</td><td>package name of the app</td>
+<tr><td>icon_url</td><td>icon of the app</td>
+<tr><td>image_url</td><td>image of the app</td>
+<tr><td>click_url</td><td>URL that have to be requested when the ad is clicked</td>
+<tr><td>impression_url</td><td>URL that have to be requested when the ad is displayed</td>
 </tbody>
 </table>
 
