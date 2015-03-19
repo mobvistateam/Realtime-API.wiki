@@ -36,10 +36,10 @@ If ping_mode == 1, two urls will be returned.<br>
 <tr><td>model</td><td>String</td><td>Yes</td><td>device model, Example: GT-9505</td></tr>
 <tr><td>screen_size</td><td>String</td><td>Yes</td><td>screen size , Example: 1920x1080</td></tr>
 <tr><td>orientation</td><td>Int</td><td>Yes</td><td>1-Vertical，2-Horizontal</td></tr>
-<tr><td>mnc</td><td>String</td><td>Yes</td><td>Mobile Network Code</td></tr>
-<tr><td>mcc</td><td>String</td><td>Yes</td><td>Mobile Country Code</td></tr>
-<tr><td>network_type</td><td>String</td><td>Yes</td><td>network_type</td></tr>
-<tr><td>language</td><td>String</td><td>Yes</td><td>system language</td></tr>
+<tr><td>mnc</td><td>String</td><td>Yes</td><td>Mobile Network Code, Example:00</td></tr>
+<tr><td>mcc</td><td>String</td><td>Yes</td><td>Mobile Country Code, Example: 460</td></tr>
+<tr><td>network_type</td><td>Int</td><td>Yes</td><td>network_type</td></tr>
+<tr><td>language</td><td>String</td><td>Yes</td><td>system language, Example: zh-TW</td></tr>
 <tr><td>timezone</td><td>String</td><td>Yes</td><td>timezone</td></tr>
 </tbody>
 </table>
