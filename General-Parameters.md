@@ -47,4 +47,4 @@ If ping_mode == 1, two urls will be returned.<br>
 > **IMPORTANT:** All our API parameters are case sensitive. Wrong use of upper or lower case characters in any of the parameters name will cause our ad-server to ignore that parameter completely.
 
 Sample of a request using these parameters:     
-http://net.rayjump.com/openapi/ad?appId=1&apiKey=8a44b3df992e13e1ef0f70d72a35c6d2&imgSize=4&clientIp=60.41.253.50&os=android&category=1&ua=Mozilla/5.0%20(Linux;%20U;%20Android%204.2.2;%20zh-tw;%20Nexus%207%20Build/JDQ39)%20AppleWebKit/534.30%20(KHTML,%20like%20Gecko)%20Version/4.0%20Safari/534.30&adNum=1
+http://net.rayjump.com/openapi/ad?app_id=1&sign=8a44b3df992e13e1ef0f70d72a35c6d2&image_size=4&client_ip=60.41.253.50&platform=1&category=1&ad_num=1
