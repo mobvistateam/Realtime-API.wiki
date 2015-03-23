@@ -35,22 +35,22 @@ JSON Response Example
   {
     "title": "APUS Launcher-Small,Fast,Boost",
     "desc": "5-stars rated over 1 million, and installed on over 90 million devices in over 235 countries.",
-    "packageName": "com.apusapps.launcher",
-    "iconUrl": "http://d11kdtiohse1a9.cloudfront.net/common/2015/01/23/142199355187006.png",
-    "imageUrl": "",
-    "impressionUrl": "http://127.0.0.1/adn_net/impression?token=54f6a22273a9f6580a000971&sign=tXWo8YoZf7306714&timestamp=1425449503",
-    "clickUrl": "http://127.0.0.1/adn_net/click?token=54f6a22273a9f6580a000981&sign=aAavDASV4a06225f&timestamp=1425449503&cid=2138&aid=1",
-    "noticeUrl": ""
+    "package_name": "com.apusapps.launcher",
+    "icon_url": "http://d11kdtiohse1a9.cloudfront.net/common/2015/01/23/142199355187006.png",
+    "image_url": "",
+    "impression_url": "http://127.0.0.1/adn_net/impression?token=54f6a22273a9f6580a000971&sign=tXWo8YoZf7306714&timestamp=1425449503",
+    "click_url": "http://127.0.0.1/adn_net/click?token=54f6a22273a9f6580a000981&sign=aAavDASV4a06225f&timestamp=1425449503&cid=2138&aid=1",
+    "notice_url": ""
   },
   {
     "title": "Mico",
     "desc": "Mico provides you the most SIMPLE and RELIABLE way to chat with strangers and meet new friends.",
-    "packageName": "com.mico",
-    "iconUrl": "http://d11kdtiohse1a9.cloudfront.net/common/2015/02/12/142373089166901.png",
-    "imageUrl": "",
-    "impressionUrl": "http://127.0.0.1/adn_net/impression?token=54f6a22273a9f6580a000991&sign=9KVU5YSJ087a605c&timestamp=1425449503",
-    "clickUrl": "http://127.0.0.1/adn_net/click?token=54f6a22273a9f6580a0009b1&sign=uuhFH57Rd215c8a0&timestamp=1425449503&cid=2604&aid=1",
-    "noticeUrl": ""
+    "package_name": "com.mico",
+    "icon_url": "http://d11kdtiohse1a9.cloudfront.net/common/2015/02/12/142373089166901.png",
+    "image_url": "",
+    "impression_url": "http://127.0.0.1/adn_net/impression?token=54f6a22273a9f6580a000991&sign=9KVU5YSJ087a605c&timestamp=1425449503",
+    "click_url": "http://127.0.0.1/adn_net/click?token=54f6a22273a9f6580a0009b1&sign=uuhFH57Rd215c8a0&timestamp=1425449503&cid=2604&aid=1",
+    "notice_url": ""
   }
   ]
 }
