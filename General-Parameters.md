@@ -31,7 +31,7 @@ If ping_mode == 1, two urls will be returned.<br>
 <tr><td>app_version_code</td><td>Int</td><td>Yes</td><td>app version code</td></tr>
 <tr><td>imei</td><td>String</td><td>No</td><td>imei</td></tr>
 <tr><td>mac</td><td>String</td><td>No</td><td>mac</td></tr>
-<tr><td>android_id</td><td>String</td><td>No</td><td>android id</td></tr>
+<tr><td>android_id</td><td>String</td><td>Yes</td><td>android id</td></tr>
 <tr><td>gaid</td><td>String</td><td>No</td><td>Google Advertising ID</td></tr>
 <tr><td>model</td><td>String</td><td>Yes</td><td>device model, Example: GT-9505</td></tr>
 <tr><td>screen_size</td><td>String</td><td>Yes</td><td>screen size , Example: 1920x1080</td></tr>
