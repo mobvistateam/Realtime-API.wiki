@@ -3,7 +3,7 @@
 <tr><td><em><b>Parameter</b></em></td><td><em><b>Type</b></em></td><td><em><b>Required?</b></em></td><td><em><b>Description</b></em></td></tr>
 <tr><td>sign</td><td>string</td><td>Yes</td><td><b>Mandatory.</b> Uniquely identifies the publisher, which is a 32-bit encryption string. md5(appId+apiKey)<br><b>Example:</b>sign=8b74bgdf992e13e1ef0f70d72a35c6d2</td></tr>
 <tr><td>app_id</td><td>int</td><td>Yes</td><td><b>Mandatory.</b> Uniquely identifies which app/site is integrated. ID generated after publisher add an app or site.<br><b>Example:</b>appId=123</td></tr>
-<tr><td>client_ip</td><td>string</td><td>No</td><td>The IP address of the device requesting the ad. The parameter is not necessary, but if you pass on it, it must be the public IP, and not a LAN IP. If your execution context is a server, you Should use X_FORWARD_FOR (if present) or REMOTE_ADDR header values you got from the client request.<br>
+<tr><td>client_ip</td><td>string</td><td>Yes</td><td>The IP address of the device requesting the ad. The parameter is not necessary, but if you pass on it, it must be the public IP, and not a LAN IP. If your execution context is a server, you Should use X_FORWARD_FOR (if present) or REMOTE_ADDR header values you got from the client request.<br>
 <b>Example: </b>clientIp=69.41.253.50</td></tr>
 <tr><td>image_size</td><td>Int</td><td>No</td><td>image size list, which is limited to the following values:<br>
 2: 320x50(banner)<br>
