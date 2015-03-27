@@ -20,6 +20,7 @@ A node of the <b>data</b>
 <tr><td>image_url</td><td>image of the app</td>
 <tr><td>click_url</td><td>URL that have to be requested when the ad is clicked</td>
 <tr><td>impression_url</td><td>URL that have to be requested when the ad is displayed</td>
+<tr><td>notice_url</td><td>URL that have to be requested to notice us the ad is clicked</td>
 </tbody>
 </table>
 
