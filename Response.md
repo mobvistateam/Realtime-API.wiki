@@ -36,6 +36,7 @@ JSON Response Example
   "msg": "success",
   "data": [
   {
+    "id":1,
     "title": "APUS Launcher-Small,Fast,Boost",
     "desc": "5-stars rated over 1 million, and installed on over 90 million devices in over 235 countries.",
     "package_name": "com.apusapps.launcher",
@@ -43,9 +44,11 @@ JSON Response Example
     "image_url": "",
     "impression_url": "http://127.0.0.1/adn_net/impression?token=54f6a22273a9f6580a000971&sign=tXWo8YoZf7306714&timestamp=1425449503",
     "click_url": "http://127.0.0.1/adn_net/click?token=54f6a22273a9f6580a000981&sign=aAavDASV4a06225f&timestamp=1425449503&cid=2138&aid=1",
-    "notice_url": ""
+    "notice_url": "",
+    "pre_click": true
   },
   {
+    "id":2,
     "title": "Mico",
     "desc": "Mico provides you the most SIMPLE and RELIABLE way to chat with strangers and meet new friends.",
     "package_name": "com.mico",
@@ -54,6 +57,7 @@ JSON Response Example
     "impression_url": "http://127.0.0.1/adn_net/impression?token=54f6a22273a9f6580a000991&sign=9KVU5YSJ087a605c&timestamp=1425449503",
     "click_url": "http://127.0.0.1/adn_net/click?token=54f6a22273a9f6580a0009b1&sign=uuhFH57Rd215c8a0&timestamp=1425449503&cid=2604&aid=1",
     "notice_url": ""
+    "pre_click": false
   }
   ]
 }
