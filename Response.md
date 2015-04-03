@@ -13,6 +13,7 @@ A node of the <b>data</b>
 <table>
 <tbody>
 <tr><td><em><b>Field</b></em></td><td><em><b>Description</b></em></td>
+<tr><td>id</td><td>unique id of data</td>
 <tr><td>title</td><td>title of the app</td>
 <tr><td>desc</td><td>desccription of the app</td>
 <tr><td>package_name</td><td>package name of the app</td>
@@ -21,6 +22,7 @@ A node of the <b>data</b>
 <tr><td>click_url</td><td> URL that have to be requested when the ad is clicked(Normally, it returns 302)</td>
 <tr><td>impression_url</td><td>URL that have to be requested when the ad is displayed</td>
 <tr><td>notice_url</td><td>URL that have to be requested to notice us the ad is clicked</td>
+<tr><td>pre_click</td><td>whether allow pre click</td>
 </tbody>
 </table>
 
