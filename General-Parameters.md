@@ -65,5 +65,5 @@ URL of the app)&noticeURL(for tracking)-> Your server directly redirect to
 clickURL, at the same time, Your server call the noticeURL in the background
 process for tracking.
 
-Sample of a request using these parameters:     
-http://net.rayjump.com/openapi/ad/v2?app_id=1&sign=1bd1277ce32975d3cf29280b0df4eb5c&image_size=4&client_ip=60.41.253.50&platform=1&category=1&ad_num=1
+Sample of a request using these parameters:  
+http://net.rayjump.com/openapi/ad/v2?app_id=1&sign=1bd1277ce32975d3cf29280b0df4eb5c&platform=1&orientation=1&&package_name=com.rayjump.game&image_size=2&app_version_code=113&android_id=72ec5adb65d8c9fcc721d7e722072cc47b698604&model=GT-I8190L&screen_size=&client_ip=190.47.43.106&os_version=4.1.2&mnc=03&mcc=730&network_type=1&language=zh-Cn&timezone=   
