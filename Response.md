@@ -19,8 +19,8 @@ A node of the <b>data</b>
 <tr><td>package_name</td><td>package name of the app</td>
 <tr><td>icon_url</td><td>icon of the app</td>
 <tr><td>image_url</td><td>image of the app</td>
-<tr><td>click_url</td><td> URL that have to be requested when the ad is clicked(Normally, it returns 302). Note: The expiration time for click_url is 1 hour.</td>
-<tr><td>impression_url</td><td>URL that have to be requested when the ad is displayed. Note: The expiration time for click_url is 5 hours.</td></td>
+<tr><td>click_url</td><td> URL that have to be requested when the ad is clicked(Normally, it returns 302). <br>Note: The expiration time for click_url is 1 hour.</td>
+<tr><td>impression_url</td><td>URL that have to be requested when the ad is displayed. <br>Note: The expiration time for click_url is 5 hours.</td></td>
 <tr><td>notice_url</td><td>URL that have to be requested to notice us the ad is clicked</td>
 <tr><td>pre_click</td><td>whether allow pre click</td>
 </tbody>
