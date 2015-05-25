@@ -34,7 +34,7 @@ If your execution context is a server, you Should use X_FORWARD_FOR (if present)
 5: 320x480(vertical  cover)<br>
 <b>Example: </b>imgSize=4</td></tr>
 
-<tr><td>useragent</td><td>string</td><td>No</td style="word-break:break-all"><td>The browser's user agent of the device, valid URL-encoded String, highly recommended.<br><b>Example:</b>ua=Mozilla/5.0%20(Linux;%20U;%20Android%204.2.2;%20zh-tw;%20Nexus%207%20Build/JDQ39)%20AppleWebKit/534.30%20(KHTML,%20like%20Gecko)%20Version/4.0%20Safari/534.30</td></tr>
+<tr><td>useragent</td><td>string</td><td>No</td style="word-break:break-all"><td>The browser's user agent of the device, valid URL-encoded String, highly recommended.<br><b>Example: </b>ua=Mozilla/5.0%20(Linux;%20U;%20Android%204.2.2;%20zh-tw;%20Nexus%207%20Build/JDQ39)%20AppleWebKit/534.30%20(KHTML,%20like%20Gecko)%20Version/4.0%20Safari/534.30</td></tr>
 
 <tr><td>category</td><td>int</td><td>No</td><td>Category of the ads:<br>
 1: Game app<br>
