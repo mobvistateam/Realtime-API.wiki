@@ -43,7 +43,7 @@ If null, then ads can be game app or utility app<br>
 <b>Example: </b>category=1</td>
 
 <tr><td>ad_num</td><td>int</td><td>No</td><td>Number of ads:<br>
-Max: 5<br>
+Max: 15<br>
 Min: 1<br>
 <b>Example: </b>ad_num=1</td></tr>
 
