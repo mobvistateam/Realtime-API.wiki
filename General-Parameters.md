@@ -24,7 +24,7 @@ If your execution context is a server, you Should use X_FORWARD_FOR (if present)
 <tr><td>orientation</td><td>Int</td><td>Yes</td><td>1-Vertical，2-Horizontal</td></tr>
 <tr><td>mnc</td><td>String</td><td>Yes</td><td>Mobile Network Code, Example: 00</td></tr>
 <tr><td>mcc</td><td>String</td><td>Yes</td><td>Mobile Country Code, Example: 460</td></tr>
-<tr><td>network_type</td><td>Int</td><td>Yes</td><td>network_type</td></tr>
+<tr><td>network_type</td><td>Int</td><td>Yes</td><td>network_type：2 = 2G;3 = 3G;4 = 4G;9 = WIFI & lan</td></tr>
 <tr><td>language</td><td>String</td><td>Yes</td><td>system language, Example: zh-TW</td></tr>
 <tr><td>timezone</td><td>String</td><td>Yes</td><td>timezone</td></tr>
 <tr><td>image_size</td><td>Int</td><td>No</td><td>image size list, which is limited to the following values:<br>
