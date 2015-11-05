@@ -1,6 +1,6 @@
 <table style="table-layout:fixed">
 <tbody>
-<tr><td><em><b>Parameter</b></em></td><td><em><b>Type</b></em></td><td><em><b>Required?</b></em></td><td><em><b>Description</b></em></td></tr>
+<tr><td><em><b>Parameter</b></em></td><td><em><b>Type</b></em></td><td><em><b>Mandatory?</b></em></td><td><em><b>Description</b></em></td></tr>
 
 <tr><td>sign</td><td>string</td><td>Yes</td><td style="word-break:break-all"><b>Mandatory.</b> Uniquely identifies the publisher, which is a 32-bit encryption string. 
 md5(appId+apiKey)<br><b>Example: </b>sign=8b74bgdf992e13e1ef0f70d72a35c6d2</td></tr>
@@ -44,7 +44,7 @@ If null, then ads can be game app or utility app<br>
 <b>Example: </b>category=1</td>
 
 <tr><td>ad_num</td><td>int</td><td>No</td><td>Number of ads:<br>
-Max: 15<br>
+Max: 20<br>
 Min: 1<br>
 <b>Example: </b>ad_num=1</td></tr>
 
@@ -55,7 +55,7 @@ Min: 1<br>
 
 <tr><td>imei</td><td>String</td><td>No</td><td>imei</td></tr>
 <tr><td>mac</td><td>String</td><td>No</td><td>mac</td></tr>
-<tr><td>gaid</td><td>String</td><td>No</td><td>Google Advertising ID</td></tr>
+<tr><td>gaid</td><td>String</td><td>Yes</td><td>Google Advertising ID</td></tr>
 </tbody>
 </table>
 
