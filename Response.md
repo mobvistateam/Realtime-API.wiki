@@ -22,7 +22,7 @@ A node of the <b>data</b>
 <tr><td>click_url</td><td> URL that have to be requested when the ad is clicked(Normally, it returns 302). <br>Note: The expiration time for click_url is 1 hour.</td>
 <tr><td>impression_url</td><td>URL that have to be requested when the ad is displayed. <br>Note: The expiration time for click_url is 1 hour.</td></td>
 <tr><td>notice_url</td><td>URL that have to be requested to notice us the ad is clicked. Note: The server needs to receive notification http code of 2xx or 3xx, which is considered successful, otherwise retry until successful notified.</td>
-<tr><td>pre_click</td><td>Abandoned Prameter. Pre-click is not allowed in any condition.</td>
+
 </tbody>
 </table>v
 
@@ -44,8 +44,8 @@ JSON Response Example
     "image_url": "",
     "impression_url": "http://127.0.0.1/adn_net/impression?token=54f6a22273a9f6580a000971&sign=tXWo8YoZf7306714&timestamp=1425449503",
     "click_url": "http://127.0.0.1/adn_net/click?token=54f6a22273a9f6580a000981&sign=aAavDASV4a06225f&timestamp=1425449503&cid=2138&aid=1",
-    "notice_url": "",
-    "pre_click": true
+    "notice_url": ""
+    
   },
   {
     "id":2,
@@ -57,7 +57,7 @@ JSON Response Example
     "impression_url": "http://127.0.0.1/adn_net/impression?token=54f6a22273a9f6580a000991&sign=9KVU5YSJ087a605c&timestamp=1425449503",
     "click_url": "http://127.0.0.1/adn_net/click?token=54f6a22273a9f6580a0009b1&sign=uuhFH57Rd215c8a0&timestamp=1425449503&cid=2604&aid=1",
     "notice_url": ""
-    "pre_click": false
+    
   }
   ]
 }
