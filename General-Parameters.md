@@ -67,3 +67,6 @@ Return: realtime API->clickURL(provided by upstream, maybe the download
 URL of the app)&noticeURL(for tracking)-> Your server directly redirect to
 clickURL, at the same time, Your server call the noticeURL in the background
 process for tracking.
+
+> ** Example: **
+http://net.rayjump.com/openapi/ads?app_id=25369&unit_id=1200&sign=2a70fa6f90abab0e990a780fef7555ab&ad_num=2&ping_mode=1&offset=0&ad_type=3&ad_source_id=1&platform=1&os_version=4.4.2&package_name=com.mobvista.test&app_version_name=3.7.5&app_version_code=2204&orientation=1&model=IM-A890S&brand=VEGA&gaid=1424c1b9-c4f4-4a80-963c-836828e4a641&mnc=05&mcc=450&network_type=4&language=ko&timezone=GMT%2B09%3A00&useragent=Mozilla%2F5.0%20%28Linux%3B%20Android%204.4.2%3B%20IM-A890S%20Build%2FKVT49L%29%20AppleWebKit%2F535.19%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F18.0.1025.133%20Mobile%20Safari%2F535.19&screen_size=1080x1920
