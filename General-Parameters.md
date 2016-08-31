@@ -16,7 +16,7 @@ If your execution context is a server, you Should use X_FORWARD_FOR (if present)
 <b>Example: </b>clientIp=69.41.253.50</td></tr>
 <tr><td>platform</td><td>Int</td><td>Yes</td><td>1-Android, 2-Ios</td></tr>
 <tr><td>os_version</td><td>String</td><td>Yes</td><td>System version, Example: 4.4.2</td></tr>
-<tr><td>package_name</td><td>String</td><td>Yes</td><td>package name</td></tr>
+<tr><td>package_name</td><td>String</td><td>No</td><td>package name</td></tr>
 <tr><td>app_version_code</td><td>Int</td><td>No</td><td>app version code</td></tr>
 <tr><td>android_id</td><td>String</td><td>No</td><td>android id</td></tr>
 <tr><td>model</td><td>String</td><td>No</td><td>device model, Example: GT-9505</td></tr>
