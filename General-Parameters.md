@@ -55,7 +55,8 @@ Min: 1<br>
 
 <tr><td>imei</td><td>String</td><td>No</td><td>imei</td></tr>
 <tr><td>mac</td><td>String</td><td>No</td><td>mac</td></tr>
-<tr><td>gaid</td><td>String</td><td>Yes</td><td>Google Advertising ID</td></tr>
+<tr><td>gaid</td><td>String</td><td>Yes</td><td>Google Advertising ID (If your osversion is android)</td></tr>
+<tr><td>gaid</td><td>String</td><td>Yes</td><td>Google Advertising ID (If your osversion is IOS)</td></tr>
 </tbody>
 </table>
 
