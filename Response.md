@@ -18,7 +18,7 @@ A node of the <b>data</b>
 <tr><td>desc</td><td>desccription of the app</td>
 <tr><td>package_name</td><td>package name of the app</td>
 <tr><td>icon_url</td><td>icon of the app</td>
-<tr><td>image_url</td><td>image of the app</td>
+<tr><td>image_url</td><td>advertising image of the app</td>
 <tr><td>click_url</td><td> URL that have to be requested when the ad is clicked(Normally, it returns 302). <br>Note: The expiration time for click_url is 1 hour.</td>
 <tr><td>impression_url</td><td>URL that have to be requested when the ad is displayed. <br>Note: The expiration time for click_url is 1 hour.</td></td>
 <tr><td>notice_url</td><td>URL that have to be requested to notice us the ad is clicked. Note: The server needs to receive notification http code of 2xx or 3xx, which is considered successful, otherwise retry until successful notified.</td>
