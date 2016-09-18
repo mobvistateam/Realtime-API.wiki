@@ -24,7 +24,7 @@ A node of the <b>data</b>
 <tr><td>notice_url</td><td>URL that have to be requested to notice us the ad is clicked. Note: The server needs to receive notification http code of 2xx or 3xx, which is considered successful, otherwise retry until successful notified.</td>
 
 </tbody>
-</table>v
+</table>
 
 
 ***
